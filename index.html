@@ -2,83 +2,177 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Manar Mahmoud Helal – Communications &amp; Electronics Engineering</title>
-<meta name="claude:search" content="Personal portfolio of Manar Mahmoud Helal, a communications and electronics engineering student. Shows her projects: a robotic arm, an AI app that checks text, links and QR codes for scams, and audio and text transmission over visible light (VLC). Lists skills, training and a LinkedIn contact link. Clean single-page engineering portfolio.">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manar Mahmoud Helal | Communications &amp; Electronics Engineering</title>
+<meta name="description" content="Engineering portfolio of Manar Mahmoud Helal: visible light communication, AI scam detection, robotics, skills and training.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#f3f6fa;--ink:#12233d;--mute:#4d5f78;--line:#cfd8e4;--beam:#d98e00;--surface:#e8eef6;
-box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1b2e;--ink:#e8eef8;--mute:#9fb0c7;--line:#2a3b56;--beam:#f2b631;--surface:#162640;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0f1b2e;--ink:#e8eef8;--mute:#9fb0c7;--line:#2a3b56;--beam:#f2b631;--surface:#162640;color-scheme:dark}
-*,*::before,*::after{box-sizing:inherit}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.65 "Sora",system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
-main{max-width:760px;margin:0 auto;padding:0 22px 64px}
-.hero{padding:56px 0 40px}
-h1{font-size:clamp(2.2rem,8vw,3.6rem);line-height:1.08;margin:0 0 14px;font-weight:700;letter-spacing:-.02em}
-.role{font-size:1.15rem;color:var(--mute);margin:0 0 22px}
-.intro{max-width:60ch;margin:0 0 26px}
-.wave{width:100%;height:auto;display:block;margin:6px 0 30px}
-.wave path{fill:none;stroke:var(--beam);stroke-width:2.5;stroke-linecap:round;stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s ease-out forwards}
-@keyframes draw{to{stroke-dashoffset:0}}
-@media (prefers-reduced-motion:reduce){.wave path{animation:none;stroke-dashoffset:0}}
-a.btn{display:inline-block;background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;text-decoration:none;font-weight:600}
-a:focus-visible{outline:3px solid var(--beam);outline-offset:3px}
-h2{font-size:1.5rem;margin:56px 0 18px;letter-spacing:-.01em}
-.proj{border-left:3px solid var(--beam);padding:2px 0 2px 18px;margin:0 0 28px}
-.proj h3{margin:0 0 6px;font-size:1.15rem}
-.proj p{margin:0 0 10px;max-width:60ch}
-.tags{display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0;list-style:none}
-.tags li{background:var(--surface);border:1px solid var(--line);border-radius:6px;padding:3px 11px;font-size:.9rem}
-.train{margin:0;padding:0;list-style:none}
-.train li{padding:14px 0;border-top:1px solid var(--line)}
-.train li:last-child{border-bottom:1px solid var(--line)}
-.train span{display:block;color:var(--mute);font-size:.95rem}
-footer{margin-top:56px;color:var(--mute);font-size:.9rem}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
 </head>
 <body>
-<main>
+<header class="nav">
+  <a class="brand" href="#top">Manar Helal</a>
+  <button class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#training">Training</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
 <section class="hero">
-<h1>Manar Mahmoud Helal</h1>
-<p class="role">Communications &amp; Electronics Engineering student</p>
-<svg class="wave" viewBox="0 0 700 60" aria-hidden="true"><path d="M0 30 H80 Q95 4 110 30 T140 30 H200 Q215 56 230 30 T260 30 H300 Q310 6 320 30 T340 30 Q350 54 360 30 T380 30 H460 Q470 4 480 30 T500 30 H560 Q575 56 590 30 T620 30 H700"/></svg>
-<p class="intro">I build things that sense, send and secure information: a robotic arm, an app that spots unsafe links, and a system that carries sound and text on light.</p>
-<a class="btn" href="https://www.linkedin.com/in/manar-helal" target="_blank" rel="noopener">Connect on LinkedIn</a>
+  <div class="wrap">
+    <div class="shot portrait" data-img="profile"></div>
+    <h1>Manar Mahmoud Helal</h1>
+    <p class="role">Communications and Electronics Engineering student</p>
+    <p class="intro">I build things that sense, send and secure information: a system that carries sound and text on light, an app that detects scams, and a robotic arm.</p>
+    <div class="actions">
+      <a class="btn gold" href="#projects">View Projects</a>
+      <a class="btn" href="assets/Manar-Helal-CV.pdf" download>Download CV</a>
+      <a class="btn" href="#contact">Contact</a>
+    </div>
+    <figure>
+      <svg id="signal" viewBox="0 0 800 70" preserveAspectRatio="none" role="img" aria-label="Square wave encoding the name MANAR in binary"><path pathLength="1"/></svg>
+      <figcaption>This signal spells “MANAR” in 8-bit binary, one high or low level per bit.</figcaption>
+    </figure>
+  </div>
 </section>
 
-<h2>Projects</h2>
-<article class="proj">
-<h3>Audio &amp; Text Transmission over Light (VLC)</h3>
-<p>A visible light communication system that sends audio and text messages through a light beam instead of radio waves.</p>
-<ul class="tags"><li>VLC</li><li>Communication systems</li><li>Electronics</li></ul>
-</article>
-<article class="proj">
-<h3>AI Scam Checker</h3>
-<p>An AI-powered app that scans text, links and QR codes and tells you whether they look suspicious or safe.</p>
-<ul class="tags"><li>AI</li><li>Cybersecurity</li><li>QR code analysis</li></ul>
-</article>
-<article class="proj">
-<h3>Robotic Arm</h3>
-<p>A robotic arm project covering the mechanical build, the electronics and the control programming.</p>
-<ul class="tags"><li>Robotics</li><li>Embedded control</li><li>Electronics</li></ul>
-</article>
+<section id="about" class="wrap split">
+  <div><h2>About me</h2><div class="shot about-photo" data-img="about"></div></div>
+  <div>
+    <p>I am a Communications and Electronics Engineering student. My work connects hardware and software: circuits and communication links on one side, programming and security on the other.</p>
+    <p>My interests include communication systems, electronics, RF circuits, networking, network security, machine learning and robotics.</p>
+    <p>My practical experience so far is academic and project-based, including visible light communication, AI scam detection and robotics projects.</p>
+  </div>
+</section>
 
-<h2>Skills</h2>
-<ul class="tags"><li>MATLAB</li><li>C#</li><li>Networking</li><li>Network security</li><li>Communication systems</li><li>Electronics</li></ul>
+<section id="projects" class="wrap">
+  <h2>Featured projects</h2>
+  <div class="cards">
+    <article><h3>Audio &amp; Text Transmission over Light</h3><p>A visible light communication system that sends audio and text messages on a light beam instead of radio waves.</p><ul class="tags"><li>VLC</li><li>Communication systems</li><li>Electronics</li></ul><a href="#vlc">View VLC details</a></article>
+    <article><h3>ScamShield AI</h3><p>An AI-powered scam detection application that checks text, links and QR codes and flags what looks suspicious.</p><ul class="tags"><li>AI</li><li>Cybersecurity</li><li>QR code analysis</li></ul>
+      <h4>Model and results</h4>
+      <p>A Support Vector Machine in a scikit-learn pipeline, using 5,000 TF-IDF features (1 and 2 word n-grams) and a domain tokenizer. The app reports 98.93% test accuracy and a 95.55% spam F1-score. Links are checked with offline structural heuristics.</p><a href="#scamshield">View ScamShield AI details</a></article>
+    <article><h3>Robotic Arm</h3><p>A practical robotics project bringing together a mechanical build, electronics and control programming.</p><ul class="tags"><li>Robotics</li><li>Embedded control</li><li>Electronics</li></ul><a href="#arm">View Robotic Arm details</a></article>
+  </div>
 
-<h2>Training</h2>
-<ul class="train">
-<li>CCNA<span>Cisco networking fundamentals</span></li>
-<li>HCIA – Security<span>Huawei network security</span></li>
-</ul>
+  <article class="detail" id="vlc">
+    <h3>Audio &amp; Text Transmission over Light (VLC)</h3>
+    <div>
+      <h4>Overview</h4>
+      <p>A visible light communication system that sends audio and text messages through a light beam instead of radio waves.</p>
+      <h4>Communication concept</h4>
+      <p>Visible light communication carries data by changing the light from a source. A detector at the other end turns those changes back into an electrical signal.</p>
+      <ol class="chain"><li>Audio or text input</li><li>Signal drives a light source</li><li>Light carries it across</li><li>Light detector receives it</li><li>Audio or text output</li></ol>
+      <p>The demonstration is built into two model houses, one fitted with a small display.</p>
+      <div class="gallery" data-gallery="vlc"></div>
+      <ul class="tags"><li>VLC</li><li>Communication systems</li><li>Electronics</li></ul>
+      <a href="#projects">Back to projects</a>
+    </div>
+  </article>
+  <article class="detail" id="scamshield">
+    <h3>ScamShield AI</h3>
+    <div>
+      <h4>Overview</h4>
+      <p>An AI-powered scam detection application built with Python and PySide6. It tells you whether content looks suspicious or safe.</p>
+      <h4>How it checks content</h4>
+      <ul><li>Machine learning text classification for messages</li><li>URL analysis for links</li><li>QR code analysis</li></ul>
+      <div class="gallery" data-gallery="scamshield"></div>
+      <ul class="tags"><li>Python</li><li>PySide6</li><li>Machine learning</li><li>Cybersecurity</li></ul>
+      <a href="#projects">Back to projects</a>
+    </div>
+  </article>
+  <article class="detail" id="arm">
+    <h3>Robotic Arm</h3>
+    <div>
+      <h4>Overview</h4>
+      <p>A practical robotics, electronics and control project covering the mechanical build, the electronics and the control programming.</p>
+      <div class="parts">
+        <section><h4>Mechanical assembly</h4><p>A jointed arm on a round base, ending in a two-finger gripper driven by gears and linkages.</p></section>
+        <section><h4>Electronics integration</h4><p>The servo motors are wired to circuit boards mounted on the base plate beside the arm.</p></section>
+      </div>
+      <h4>Technologies and components</h4>
+      <dl class="spec">
+        <dt>Actuators</dt><dd>Servo motors</dd>
+      </dl>
+      <div class="gallery" data-gallery="arm"></div>
+      <ul class="tags"><li>Robotics</li><li>Embedded control</li><li>Electronics</li></ul>
+      <a href="#projects">Back to projects</a>
+    </div>
+  </article>
 
-<h2>Contact</h2>
-<p>The best way to reach me is on <a href="https://www.linkedin.com/in/manar-helal" target="_blank" rel="noopener" style="color:var(--ink)">LinkedIn</a>.</p>
-<footer>© 2026 Manar Mahmoud Helal</footer>
+  <article class="detail" id="twoport">
+    <h3>T-Network, Z-Parameter and BJT Unit</h3>
+    <div>
+      <p><strong>Status: in progress.</strong> A hardware project I am working on, built into a wooden box with a display and push buttons for T-Network, Z-Parameter and BJT.</p>
+      <h4>What is on the unit</h4>
+      <ul><li>Arduino Nano and discrete components on a breadboard</li><li>Port 1, Port 2 and ground sockets</li><li>Input, output, ground and +9V sockets</li></ul>
+      <div class="gallery" data-gallery="twoport"></div>
+      <ul class="tags"><li>Arduino</li><li>Electronics</li><li>Two-port networks</li></ul>
+      <a href="#projects">Back to projects</a>
+    </div>
+  </article>
+
+  <article class="detail" id="sound">
+    <h3>Push-Button Sound Circuit</h3>
+    <div>
+      <p>An electronics project on a breadboard: pressing a push button plays a tone through a speaker. The video’s sound is a clean recreation of that tone, without background voices.</p>
+      <video controls playsinline preload="none" poster="assets/images/electronics-sound-circuit.jpg" aria-label="Demonstration of the push-button sound circuit"><source src="assets/videos/electronics-sound-circuit.mp4" type="video/mp4"></video>
+      <ul class="tags"><li>Electronics</li><li>Breadboard prototyping</li></ul>
+      <a href="#projects">Back to projects</a>
+    </div>
+  </article>
+
+  <h3 class="more">Other projects</h3>
+  <div class="cards two">
+    <article><h3>Push-Button Sound Circuit</h3><p>An electronics project that plays a tone when a button is pressed.</p><ul class="tags"><li>Electronics</li></ul><a href="#sound">Watch the demo</a></article>
+    <article><h3>T-Network, Z-Parameter and BJT Unit</h3><p>An Arduino-based hardware project, currently in progress.</p><ul class="tags"><li>Arduino</li><li>Electronics</li></ul><a href="#twoport">View details</a></article>
+    <article><h3>Superheterodyne Receiver</h3><p>A radio receiver that shifts the incoming signal to a fixed intermediate frequency so it can be filtered and demodulated.</p><ul class="tags"><li>RF</li><li>Analog communication</li><li>Electronics</li></ul></article>
+    <article><h3>Line Follower Robot</h3><p>A small robot that detects a line with sensors and steers itself along it.</p><ul class="tags"><li>Sensors</li><li>Circuit design</li><li>Robotics</li></ul></article>
+  </div>
+</section>
+
+<section id="skills" class="wrap split">
+  <h2>Technical skills</h2>
+  <dl>
+    <dt>Programming and tools</dt><dd><ul class="tags"><li>Python</li><li>C#</li><li>MATLAB</li><li>Machine Learning</li></ul></dd>
+    <dt>Networks and security</dt><dd><ul class="tags"><li>Networking</li><li>Network Security</li></ul></dd>
+    <dt>Engineering</dt><dd><ul class="tags"><li>Electronics</li><li>Communication Systems</li><li>RF Circuits</li></ul></dd>
+  </dl>
+</section>
+
+<section id="training" class="wrap split">
+  <h2>Certifications and training</h2>
+  <ul class="list">
+    <li><strong>HCIA-Security V4.0 course completion</strong><span>NTI / Huawei Egyptian Talent Academy, August 2026. 80 hours, score 97%.</span><div class="gallery" data-gallery="hcia"></div></li>
+    <li><strong>CCNA course series, three courses completed</strong><span>Cisco Networking Academy through the National Telecommunication Institute, July and August 2026: Introduction to Networks; Switching, Routing, and Wireless Essentials; Enterprise Networking, Security, and Automation.</span><div class="gallery" data-gallery="ccna"></div></li>
+  </ul>
+</section>
+
+<section id="education" class="wrap split">
+  <h2>Education</h2>
+  <div class="school">
+    <div class="shot logo" data-img="logo"></div>
+    <h3>Higher Institute of Engineering and Technology, Kafr El-Sheikh, Egypt</h3>
+    <p lang="ar" dir="rtl">المعهد العالي للهندسة والتكنولوجيا بكفر الشيخ</p>
+    <dl><dt>Department</dt><dd>Communications and Electronics Engineering</dd><dt>Academic status</dt><dd>Undergraduate Engineering Student</dd></dl>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <p>Get in touch about engineering projects, internships or collaboration.</p>
+    <div class="actions">
+      <a class="btn gold" href="https://www.linkedin.com/in/manar-helal" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" id="email" hidden>Email me</a>
+      <a class="btn" id="github" target="_blank" rel="noopener" hidden>GitHub</a>
+    </div>
+  </div>
+</section>
 </main>
+<footer>© 2026 Manar Mahmoud Helal</footer>
 </body>
 </html>
