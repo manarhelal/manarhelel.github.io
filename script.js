@@ -27,7 +27,7 @@ show("#github", GITHUB);
 
 function picture([file, alt]) {
   const link = document.createElement("a"), img = document.createElement("img");
-  link.href = img.src = "assets/images/" + file;
+  link.href = img.src = file;
   link.target = "_blank";
   img.alt = alt;
   link.append(img);
