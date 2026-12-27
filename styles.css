@@ -68,18 +68,10 @@ footer{background:var(--navy);color:#a9b6cc;text-align:center;padding:24px;borde
 .spec dt,.spec dd{padding:10px 8px 10px 0;margin:0;border-bottom:1px solid var(--line)}
 .shot:empty,.gallery:empty{display:none}
 .shot img{display:block;max-width:100%}
-.portrait img{width:170px;height:170px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);margin-bottom:24px}
 .cert{margin-top:12px}.cert img{width:min(100%,420px);border:1px solid var(--line)}
 .logo img{max-height:90px;margin-bottom:12px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:14px;margin-top:24px}
 .gallery img{width:100%;height:220px;object-fit:contain;background:var(--card);border:1px solid var(--line)}
-@media (min-width:861px){
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:48px}
-.hero .wrap>*{grid-column:1}
-.hero .portrait{grid-column:2;grid-row:1/span 4;align-self:center}
-.hero .portrait img{width:320px;height:320px;margin:0}
-.hero figure{grid-column:1/-1}
-}
 @media (max-width:860px){
 .cards,.cards.two{grid-template-columns:1fr}
 .split,.detail{grid-template-columns:1fr;gap:12px}
@@ -91,7 +83,6 @@ nav{flex-wrap:wrap}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.js .reveal{opacity:1;transform:none}}
 [data-gallery="arm"] img{height:380px}
-.about-photo img{width:min(240px,100%);aspect-ratio:4/5;object-fit:cover;border:3px solid var(--gold);border-radius:16px}
 .school{border-left:3px solid var(--gold);padding-left:20px}
 .school h3{font-size:1.4rem}
 .school p{color:var(--mute);margin:8px 0 18px;text-align:left;font-size:1.1rem}

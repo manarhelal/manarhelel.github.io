@@ -3,28 +3,63 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Manar Mahmoud Helal - CV</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-body{font:15px/1.6 Georgia,serif;color:#0a1a33;background:#fff;max-width:720px;margin:auto;padding:32px 24px}
-h1{margin:0}h2{font-size:1.1rem;border-bottom:2px solid #d4af5a;margin-top:24px}
-a{color:#0a1a33}button{font:inherit;padding:8px 18px;background:#0a1a33;color:#e2c47a;border:0;cursor:pointer}
-@media print{.tools{display:none}body{padding:0}}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.55 Calibri,Carlito,"Segoe UI",Arial,sans-serif;color:#0a1a33;background:#e9ecf2;padding:24px 12px}
+.tools,main{max-width:800px;margin:0 auto}
+.tools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.tools a,.tools button{font:inherit;font-weight:700;padding:8px 18px;border:1px solid #0a1a33;border-radius:4px;background:#fff;color:#0a1a33;text-decoration:none;cursor:pointer}
+.tools a[download]{background:#0a1a33;color:#e2c47a}
+main{background:#fff;box-shadow:0 8px 30px #0a1a3320}
+header{background:#0a1a33;color:#fff;padding:32px 44px 26px;border-bottom:4px solid #d4af5a}
+h1{font:600 2.3rem/1.15 Georgia,serif}
+header p{margin-top:6px} header .role{color:#e2c47a;font-size:1.1rem} header a{color:#fff}
+.body{padding:12px 44px 36px}
+h2{font:600 1.15rem Georgia,serif;border-bottom:1.5px solid #d4af5a;padding-bottom:3px;margin:20px 0 10px;break-after:avoid}
+h3{font-size:1rem}
+.item{margin-bottom:10px;break-inside:avoid}
+.meta{color:#705510;font-size:.9rem}
+dl{display:grid;grid-template-columns:180px 1fr;gap:4px 14px} dt{font-weight:700}
+ul{padding-left:18px}
+@media(max-width:600px){header,.body{padding-left:20px;padding-right:20px}h1{font-size:1.8rem}dl{grid-template-columns:1fr}dd{margin-bottom:6px}}
+@page{size:A4;margin:12mm 0}
+@page:first{margin-top:0}
+@media print{body{background:#fff;padding:0;font-size:13.5px}.tools{display:none}main{box-shadow:none;max-width:none}header{-webkit-print-color-adjust:exact;print-color-adjust:exact}body{line-height:1.35;font-size:13px}header{padding-top:20px;padding-bottom:16px}.body{padding-bottom:0}h2{margin:11px 0 6px}.item{margin-bottom:5px}dl{gap:1px 14px}}
 </style>
 </head>
 <body>
-<p class="tools"><a href="index.html">Back to portfolio</a> &nbsp; <a href="assets/Manar-Helal-CV.pdf" download>Download PDF</a> &nbsp; <button onclick="window.print()">Print</button></p>
+<nav class="tools"><a href="index.html">Back to portfolio</a><a href="assets/Manar-Helal-CV.pdf" download>Download PDF</a><button onclick="window.print()">Print</button></nav>
+<main>
+<header>
 <h1>Manar Mahmoud Helal</h1>
-<p>Communications and Electronics Engineering student<br><a href="https://www.linkedin.com/in/manar-helal">linkedin.com/in/manar-helal</a></p>
-<h2>Education</h2><p>Higher Institute of Engineering and Technology, Kafr El-Sheikh, Egypt<br>Department of Communications and Electronics Engineering, Undergraduate Engineering Student</p>
+<p class="role">Communications and Electronics Engineering Student</p>
+<p>Contact: <a href="https://www.linkedin.com/in/manar-helal">linkedin.com/in/manar-helal</a></p>
+</header>
+<div class="body">
+<h2>Professional Summary</h2>
+<p>Undergraduate Communications and Electronics Engineering student with academic and hands-on project work in visible light communication, electronics, robotics and AI-based scam detection. Completed training in network security (HCIA-Security course) and Cisco networking (three CCNA courses).</p>
+<h2>Education</h2>
+<h3>Higher Institute of Engineering and Technology, Kafr El-Sheikh, Egypt</h3>
+<p>Department of Communications and Electronics Engineering, Undergraduate Engineering Student</p>
+<h2>Technical Skills</h2>
+<dl><dt>Programming</dt><dd>Python, C#, MATLAB</dd><dt>Artificial intelligence</dt><dd>Machine Learning</dd><dt>Networks and security</dt><dd>Networking, Network Security</dd><dt>Engineering</dt><dd>Electronics, Communication Systems, RF Circuits</dd></dl>
 <h2>Projects</h2>
+<div class="item"><h3>ScamShield AI</h3><p class="meta">Python, PySide6, scikit-learn</p><p>Scam detection application that classifies messages with a Support Vector Machine and analyzes links and QR codes.</p></div>
+<div class="item"><h3>Audio &amp; Text Transmission over Light (VLC)</h3><p class="meta">Visible light communication, electronics</p><p>System that transmits audio and text on a light beam instead of radio waves.</p></div>
+<div class="item"><h3>Robotic Arm</h3><p class="meta">Robotics, servo motors, control</p><p>Jointed arm with a gear-and-linkage gripper, combining mechanical build, electronics and control programming.</p></div>
+<div class="item"><h3>T-Network, Z-Parameter and BJT Unit (in progress)</h3><p class="meta">Arduino Nano, two-port networks</p><p>Boxed hardware unit with a display, push buttons and port, input and output sockets.</p></div>
+<div class="item"><h3>Push-Button Sound Circuit</h3><p class="meta">Electronics, breadboard prototyping</p><p>Circuit that plays a tone through a speaker when a button is pressed.</p></div>
+<div class="item"><h3>Superheterodyne Receiver</h3><p class="meta">RF, analog communication</p><p>Radio receiver that shifts the incoming signal to a fixed intermediate frequency for filtering and demodulation.</p></div>
+<div class="item"><h3>Line Follower Robot</h3><p class="meta">Sensors, circuit design, robotics</p><p>Robot that detects a line with sensors and steers itself along it.</p></div>
+<h2>Certifications and Training</h2>
 <ul>
-<li><b>Audio &amp; Text Transmission over Light (VLC):</b> sends audio and text through a light beam instead of radio waves.</li>
-<li><b>ScamShield AI:</b> AI-powered scam detection app built with Python and PySide6, using machine learning text classification (Support Vector Machine) with URL and QR code analysis.</li>
-<li><b>Robotic Arm:</b> mechanical build, electronics and control programming.</li>
-<li><b>T-Network, Z-Parameter and BJT Unit (in progress):</b> Arduino Nano based hardware project.</li>
-<li><b>Superheterodyne Receiver:</b> radio receiver using a fixed intermediate frequency.</li>
-<li><b>Line Follower Robot:</b> sensor-guided, self-steering robot.</li>
+<li><b>HCIA-Security V4.0 course completion</b>, NTI / Huawei Egyptian Talent Academy, August 2026 (80 hours, score 97%)</li>
+<li><b>CCNA: Introduction to Networks</b>, Cisco Networking Academy through NTI, July 2026</li>
+<li><b>CCNA: Switching, Routing, and Wireless Essentials</b>, Cisco Networking Academy through NTI, August 2026</li>
+<li><b>CCNA: Enterprise Networking, Security, and Automation</b>, Cisco Networking Academy through NTI, August 2026</li>
 </ul>
-<h2>Technical skills</h2><p>Python, C#, MATLAB, Machine Learning, Networking, Network Security, Electronics, Communication Systems, RF Circuits</p>
-<h2>Certifications and training</h2><ul><li>HCIA-Security V4.0 course, NTI / Huawei Egyptian Talent Academy, August 2026 (80 hours, score 97%)</li><li>CCNA: Introduction to Networks, Cisco Networking Academy (NTI), July 2026</li><li>CCNA: Switching, Routing, and Wireless Essentials, August 2026</li><li>CCNA: Enterprise Networking, Security, and Automation, August 2026</li></ul>
+</div>
+</main>
 </body>
 </html>

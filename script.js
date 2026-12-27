@@ -4,8 +4,6 @@ const GITHUB = "";  // e.g. "https://github.com/your-username"
 
 // Images in assets/images, as ["file name", "description"].
 const IMAGES = {
-  profile: [["profile.jpg", "Portrait of Manar Mahmoud Helal"]],
-  about: [["profile-about.jpg", "Manar Mahmoud Helal wearing a beige headscarf and olive top"]],
   logo: [],
   vlc: [["vlc-project.jpg", "VLC demonstration built into two model houses"]],
   scamshield: [["scamshield-dashboard.jpg", "ScamShield AI dashboard with model status and scan counts"], ["scamshield-message-scanner.jpg", "ScamShield AI message scanner screen"], ["scamshield-url-analyzer.jpg", "ScamShield AI URL threat analyzer screen"], ["scamshield-qr-scanner.jpg", "ScamShield AI QR code security scanner screen"]],
@@ -27,7 +25,7 @@ show("#github", GITHUB);
 
 function picture([file, alt]) {
   const link = document.createElement("a"), img = document.createElement("img");
-  link.href = img.src = file;
+  link.href = img.src = "assets/images/" + file;
   link.target = "_blank";
   img.alt = alt;
   link.append(img);
